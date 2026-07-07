@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Login Page - Clean and Minimal Design">
+    <title>Login - Welcome Back</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Left Section: Hero Area for Illustrations/Animations -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <!-- Placeholder for future illustrations, 3D objects, or branding -->
+                <div class="hero-placeholder">
+                    <!-- Animated Geometric Shapes -->
+                    <div class="hero-shapes">
+                        <div class="shape"></div>
+                        <div class="shape"></div>
+                        <div class="shape"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Right Section: Login Form -->
+        <section class="login-container">
+            <div class="login-card">
+                
+                <!-- Brand Logo/Title -->
+                <div class="brand">
+                    <div class="logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="10" fill="#0B3286"/>
+                            <path d="M20 10L28 16V24L20 30L12 24V16L20 10Z" stroke="#F7C8B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h2 class="brand-name">YourBrand</h2>
+                </div>
+                
+                <!-- Welcome Header -->
+                <div class="login-header">
+                    <h1>Welcome back</h1>
+                    <p>Enter your credentials to access your account</p>
+                </div>
+                
+                <!-- Login Form -->
+                <form class="login-form" action="#" method="post">
+                    
+                    <!-- Email Input -->
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="name@example.com"
+                            required
+                            autocomplete="email">
+                    </div>
+                    
+                    <!-- Password Input -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            placeholder="Enter your password"
+                            required
+                            autocomplete="current-password">
+                    </div>
+                    
+                    <!-- Remember Me & Forgot Password -->
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember" name="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+                    
+                    <!-- Login Button -->
+                    <button type="submit" class="btn btn-primary">
+                        Log in
+                    </button>
+                    
+                    <!-- Divider -->
+                    <div class="divider">
+                        <span>OR</span>
+                    </div>
+                    
+                    <!-- Google Sign In Button -->
+                    <button type="button" class="btn btn-google">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19.8055 10.2292C19.8055 9.55056 19.7508 9.10078 19.6323 8.63281H10.2002V11.5093H15.5922C15.5012 12.3324 14.9636 13.5602 13.7599 14.3834L13.7446 14.4822L16.6672 16.691L16.8738 16.7109C18.7199 15.0452 19.8055 12.837 19.8055 10.2292Z" fill="#4285F4"/>
+                            <path d="M10.2002 19.0001C12.5457 19.0001 14.5093 18.2316 16.0011 16.7109L13.7599 14.3834C13.1313 14.8424 12.2718 15.1741 10.2002 15.1741C7.90927 15.1741 5.96385 13.5084 5.2626 11.2734L5.16805 11.2817L2.14012 13.5633L2.10547 13.653C3.58813 16.5749 6.64106 19.0001 10.2002 19.0001Z" fill="#34A853"/>
+                            <path d="M5.2626 11.2734C5.08972 10.7871 4.98967 10.2644 4.98967 9.72348C4.98967 9.18253 5.08972 8.65985 5.25352 8.17353L5.24898 8.06836L2.18653 5.75195L2.10547 5.79395C1.56538 6.8648 1.25 8.06017 1.25 9.72348C1.25 11.3868 1.56538 12.5822 2.10547 13.653L5.2626 11.2734Z" fill="#FBBC05"/>
+                            <path d="M10.2002 4.27273C12.7183 4.27273 14.4097 5.34364 15.3783 6.24909L17.3874 4.30182C14.5002 1.63855 12.5457 1 10.2002 1C6.64106 1 3.58813 3.42515 2.10547 6.34697L5.25352 8.17355C5.96385 5.93855 7.90927 4.27273 10.2002 4.27273Z" fill="#EB4335"/>
+                        </svg>
+                        Continue with Google
+                    </button>
+                    
+                </form>
+                
+                <!-- Sign Up Link -->
+                <div class="signup-link">
+                    <p>Don't have an account? <a href="#">Sign up</a></p>
+                </div>
+                
+            </div>
+        </section>
+        
+    </div>
+    
+</body>
+</html>
